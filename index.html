@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Houssam Saleh Alrifaii | Data Scientist</title>
+  <meta name="description" content="Data scientist with account management experience. Builder of TenderLens, a machine learning and AI platform on 3.56M EU public contracts.">
+
+  <!-- Preview card when the link is shared on LinkedIn and other sites -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://houssamalrifaii.github.io/">
+  <meta property="og:title" content="Houssam Saleh Alrifaii | Data Scientist">
+  <meta property="og:description" content="Data scientist with account management experience. Machine learning, LLM agents and analytics that drive business decisions.">
+  <meta property="og:image" content="https://houssamalrifaii.github.io/assets/houssam.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0d1b2a;
+      --bg-alt: #0a1622;
+      --card: #1b263b;
+      --border: #2a3a55;
+      --text: #e0e1dd;
+      --muted: #9aa6b2;
+      --accent: #2b8de0;
+      --accent-soft: rgba(43, 141, 224, 0.14);
+      --radius: 14px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+    /* Navigation */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(13, 27, 42, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+    nav .brand { font-weight: 800; color: var(--text); letter-spacing: 0.2px; }
+    nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+    nav ul a { color: var(--muted); font-size: 14px; font-weight: 500; }
+    nav ul a:hover { color: var(--text); text-decoration: none; }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    section.alt { background: var(--bg-alt); }
+    h2 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.3px; }
+    .lead { color: var(--muted); margin: 0 0 32px; max-width: 680px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+
+    /* Hero */
+    .hero { padding: 80px 0 64px; }
+    .hero .wrap { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: center; }
+    .hero img.photo {
+      width: 220px; height: 220px; border-radius: 50%; object-fit: cover;
+      border: 3px solid var(--accent); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+    }
+    .hero h1 { font-size: 44px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.8px; }
+    .hero .role { font-size: 20px; color: var(--accent); font-weight: 600; margin: 0 0 16px; }
+    .hero p.intro { color: var(--muted); font-size: 17px; margin: 0 0 24px; max-width: 620px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 18px; border-radius: 10px; font-weight: 600; font-size: 15px;
+      border: 1px solid var(--border); color: var(--text); background: var(--card);
+    }
+    .btn:hover { text-decoration: none; border-color: var(--accent); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn.primary:hover { filter: brightness(1.08); }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; }
+    .about-grid p { margin: 0 0 14px; }
+    .facts { list-style: none; margin: 0; padding: 0; }
+    .facts li { padding: 10px 0; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; gap: 12px; }
+    .facts li:last-child { border-bottom: none; }
+    .facts span:first-child { color: var(--muted); }
+    .facts span:last-child { text-align: right; font-weight: 500; }
+
+    /* Project */
+    .project-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: flex-end; margin-bottom: 24px; }
+    .project-head h3 { font-size: 26px; margin: 0; }
+    .project-head p { margin: 4px 0 0; color: var(--muted); }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 28px; }
+    .metric { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
+    .metric .value { font-size: 30px; font-weight: 800; color: var(--text); line-height: 1.1; }
+    .metric .label { color: var(--muted); font-size: 14px; margin-top: 6px; }
+    .shots { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin-bottom: 28px; }
+    .shots .stack { display: grid; gap: 16px; }
+    .shots img { border-radius: 10px; border: 1px solid var(--border); width: 100%; height: 100%; object-fit: cover; }
+    .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 24px; }
+    .features h4 { margin: 0 0 6px; font-size: 16px; }
+    .features p { margin: 0; color: var(--muted); font-size: 15px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      font-size: 13px; padding: 5px 11px; border-radius: 999px;
+      background: var(--accent-soft); color: #9cc9f2; border: 1px solid rgba(43, 141, 224, 0.35);
+    }
+    .other { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 40px; }
+    .other h4 { margin: 0 0 6px; font-size: 17px; }
+    .other p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+
+    /* Experience */
+    .timeline { display: grid; gap: 16px; }
+    .job-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; }
+    .job-top h3 { font-size: 18px; margin: 0; }
+    .job-top .when { color: var(--muted); font-size: 14px; }
+    .job .org { color: var(--accent); font-weight: 600; font-size: 15px; margin: 2px 0 10px; }
+    .job ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    .job li { margin: 4px 0; }
+    .job li strong { color: var(--text); font-weight: 600; }
+    .edu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
+    .edu h3 { font-size: 17px; margin: 0 0 4px; }
+    .edu p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .skills h3 { font-size: 16px; margin: 0 0 12px; }
+
+    /* Certifications */
+    .certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .cert { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .cert h3 { font-size: 16px; margin: 0 0 2px; }
+    .cert p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    /* Contact */
+    .contact { text-align: center; }
+    .contact .lead { margin-left: auto; margin-right: auto; }
+    .contact-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
+
+    footer { border-top: 1px solid var(--border); padding: 24px 0; color: var(--muted); font-size: 14px; text-align: center; }
+
+    /* Phones and small tablets */
+    @media (max-width: 860px) {
+      nav ul { display: none; }
+      .hero .wrap { grid-template-columns: 1fr; text-align: center; gap: 24px; }
+      .hero img.photo { margin: 0 auto; width: 170px; height: 170px; }
+      .hero h1 { font-size: 34px; }
+      .hero p.intro { margin-left: auto; margin-right: auto; }
+      .buttons { justify-content: center; }
+      .about-grid, .shots, .features, .other, .edu, .certs { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(2, 1fr); }
+      .skills { grid-template-columns: 1fr; }
+      section { padding: 56px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Houssam Alrifaii</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <img class="photo" src="assets/houssam.jpg" alt="Portrait of Houssam Saleh Alrifaii" width="220" height="220">
+    <div>
+      <h1>Houssam Saleh Alrifaii</h1>
+      <p class="role">Data Scientist | Account Management &amp; Sales Analytics</p>
+      <p class="intro">I build machine learning and AI systems, and I manage partner accounts across the Levant.
+        I turn data into decisions that sales and business teams can act on.</p>
+      <div class="buttons">
+        <a class="btn primary" href="https://tenderlens-eu.streamlit.app" target="_blank" rel="noopener">Try TenderLens</a>
+        <a class="btn" href="assets/Houssam_Alrifaii_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/houssamsalehalrifaii/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/HoussamAlrifaii" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="alt" id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p class="lead">A data scientist who also sits on the business side of the table.</p>
+    <div class="about-grid">
+      <div>
+        <p>I'm a data scientist from Beirut with a foot in two worlds. On one side, I build data pipelines, machine
+          learning models and AI assistants. On the other, I work as an account manager at Redington, handling partner
+          accounts for Jordan and Lebanon, with Syria coming next.</p>
+        <p>That mix shapes how I work. Speaking with partners every week taught me that a model's score matters less
+          than the decision it changes. So when I build something, I start from the question a sales team, a buyer or
+          an auditor actually needs answered, and I measure results honestly.</p>
+        <p>My latest project, <a href="#project">TenderLens</a>, turns 3.56 million EU public contracts into a live
+          tool that spots tenders at risk of weak competition, estimates fair prices and answers questions in plain
+          language. I also teach Python and data fundamentals to beginners, which keeps me good at explaining technical
+          ideas simply.</p>
+      </div>
+      <div class="card">
+        <ul class="facts">
+          <li><span>Based in</span><span>Beirut, Lebanon</span></li>
+          <li><span>Focus</span><span>Data science, ML, LLM agents, analytics</span></li>
+          <li><span>Business</span><span>Account management, sales pipeline and forecasting</span></li>
+          <li><span>Education</span><span>B.Sc. Computer Science, GPA 3.82</span></li>
+          <li><span>Languages</span><span>Arabic, English, German (beginner)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="project">
+  <div class="wrap">
+    <h2>Featured project</h2>
+    <p class="lead">End to end: from raw open data to models, an AI assistant, a live web app and an automated monthly refresh.</p>
+
+    <div class="project-head">
+      <div>
+        <h3>TenderLens: Procurement Intelligence</h3>
+        <p>One in three EU public tenders receives a single bid. TenderLens finds where competition is weak, what a
+          contract should cost, and where small businesses can win.</p>
+      </div>
+      <div class="buttons">
+        <a class="btn primary" href="https://tenderlens-eu.streamlit.app" target="_blank" rel="noopener">Live app</a>
+        <a class="btn" href="https://github.com/HoussamAlrifaii/procurement-intelligence" target="_blank" rel="noopener">Code and docs</a>
+      </div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><div class="value">3.56M</div><div class="label">EU contract awards analysed (2019–2022, 33 countries)</div></div>
+      <div class="metric"><div class="value">2.4x</div><div class="label">More single-bid tenders found in the riskiest 10% the model flags</div></div>
+      <div class="metric"><div class="value">26%</div><div class="label">Typical price error when the buyer publishes an estimate</div></div>
+      <div class="metric"><div class="value">12/12</div><div class="label">AI assistant answers grounded in the data on a held-out test</div></div>
+    </div>
+
+    <div class="shots">
+      <a href="assets/app_home.jpg" target="_blank" rel="noopener"><img src="assets/app_home.jpg" alt="TenderLens home page" loading="lazy"></a>
+      <div class="stack">
+        <a href="assets/app_market.jpg" target="_blank" rel="noopener"><img src="assets/app_market.jpg" alt="TenderLens market explorer showing contracts, buyers and winners" loading="lazy"></a>
+        <a href="assets/dashboard_1_overview.jpg" target="_blank" rel="noopener"><img src="assets/dashboard_1_overview.jpg" alt="Power BI overview dashboard of single-bid rates" loading="lazy"></a>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="card">
+        <h4>Data pipeline and analytics</h4>
+        <p>One-command ETL with data quality checks, a DuckDB star schema, SQL analysis and a four-page Power BI dashboard.</p>
+      </div>
+      <div class="card">
+        <h4>Machine learning</h4>
+        <p>A LightGBM single-bid risk model (ROC-AUC 0.76) and a quantile price model with calibrated ranges, trained only on
+          information known before publication and explained with SHAP.</p>
+      </div>
+      <div class="card">
+        <h4>LLM agent</h4>
+        <p>Describe your company in any language: the assistant finds the right procurement codes, searches 1.5M awards and
+          runs both models. Every figure is checked against the data.</p>
+      </div>
+      <div class="card">
+        <h4>Deployment and automation</h4>
+        <p>Streamlit web app, FastAPI REST API, Docker, 89 automated tests and a monthly refresh that writes a red-flag report
+          for auditors.</p>
+      </div>
+    </div>
+
+    <div class="tags">
+      <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DuckDB</span><span class="tag">pandas</span>
+      <span class="tag">LightGBM</span><span class="tag">scikit-learn</span><span class="tag">SHAP</span><span class="tag">LLM tool calling</span>
+      <span class="tag">Power BI</span><span class="tag">Streamlit</span><span class="tag">FastAPI</span><span class="tag">Docker</span>
+      <span class="tag">pytest</span>
+    </div>
+
+    <h3 style="font-size:22px;margin:48px 0 0;">Other projects</h3>
+    <div class="other" style="margin-top:20px;">
+      <div class="card">
+        <h4>Smart Justice: recidivism risk</h4>
+        <p>Logistic regression and random forest models to assess reoffending risk, with a bias analysis across demographic groups.</p>
+        <div class="tags"><span class="tag">scikit-learn</span><span class="tag">Fairness analysis</span></div>
+      </div>
+      <div class="card">
+        <h4>AI for Insurance</h4>
+        <p>Predicting medical costs and classifying smoking behavior (97% accuracy) from insurance data.
+          <a href="https://github.com/HoussamAlrifaii/AI-for-Insurance-Costs-and-Smoking-Behavior" target="_blank" rel="noopener">GitHub</a></p>
+        <div class="tags"><span class="tag">Regression</span><span class="tag">Classification</span></div>
+      </div>
+      <div class="card">
+        <h4>Object detection and tracking</h4>
+        <p>A Flask web app for real-time detection and tracking with a custom-trained YOLOv8 model, Kalman filter and ByteTrack.</p>
+        <div class="tags"><span class="tag">YOLOv8</span><span class="tag">Computer vision</span><span class="tag">Flask</span></div>
+      </div>
+      <div class="card">
+        <h4>PawsNClaws: image classification</h4>
+        <p>A VGG16 convolutional network classifying cats and dogs (89% accuracy) with K-fold cross-validation.</p>
+        <div class="tags"><span class="tag">Deep learning</span><span class="tag">TensorFlow / Keras</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Account management and analytics, from partner calls to predictive models.</p>
+    <div class="timeline">
+      <div class="card job">
+        <div class="job-top"><h3>Account Manager</h3><span class="when">Feb 2026 – Present · Remote</span></div>
+        <div class="org">Redington Group</div>
+        <ul>
+          <li>Manage partner accounts for <strong>Jordan and Lebanon</strong> end to end: partner calls and onboarding, quotations,
+            vendor coordination and order loading (<strong>40+ orders</strong>); taking over <strong>Syria</strong> next.</li>
+          <li>Grew <strong>Fortinet's sales share in the Jordan market from 4% to 30%</strong>.</li>
+          <li>Meet existing and new partners <strong>every week in Lebanon</strong> to introduce Redington and grow the partner base.</li>
+          <li>Own the <strong>sales pipeline and forecast</strong> for both countries.</li>
+        </ul>
+      </div>
+      <div class="card job">
+        <div class="job-top"><h3>Freelance Instructor, Data and Productivity Tools</h3><span class="when">May 2026 – Present · Remote</span></div>
+        <div class="org">Tomohi</div>
+        <ul>
+          <li>Teach Excel, Python and data science fundamentals with hands-on curricula for non-technical learners.</li>
+        </ul>
+      </div>
+      <div class="card job">
+        <div class="job-top"><h3>Analytics Trainee</h3><span class="when">Jun 2024 – Sep 2024 · Beirut</span></div>
+        <div class="org">Forward Mena</div>
+        <ul>
+          <li>Built predictive models including the Smart Justice recidivism predictor (<strong>92.5% accuracy</strong>), improving
+            performance by 15% over the baseline through feature engineering.</li>
+          <li>Developed Tableau dashboards that improved data visibility for stakeholder decisions.</li>
+        </ul>
+      </div>
+      <div class="card job">
+        <div class="job-top"><h3>Data Science Intern</h3><span class="when">Feb 2024 – Apr 2024 · Beirut</span></div>
+        <div class="org">FEKRA</div>
+        <ul>
+          <li>Performed exploratory analysis with Python, Excel and SQL, and deployed an Employee Attrition dashboard that
+            informed retention strategy.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="edu">
+      <div class="card">
+        <h3>B.Sc. Computer Science</h3>
+        <p>Lebanese International University, Beirut · GPA 3.82 · 2022 – 2025</p>
+      </div>
+      <div class="card">
+        <h3>Data Science Specialization</h3>
+        <p>ZAKA AI, Beirut · 2024 – 2025</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">Technical depth with commercial sense.</p>
+    <div class="skills">
+      <div class="card">
+        <h3>Data and analytics</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">pandas</span><span class="tag">NumPy</span>
+          <span class="tag">DuckDB</span><span class="tag">ETL</span><span class="tag">Excel</span><span class="tag">Power BI (DAX)</span>
+          <span class="tag">Tableau</span><span class="tag">Data visualization</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Machine learning and AI</h3>
+        <div class="tags">
+          <span class="tag">Machine learning</span><span class="tag">Statistics</span><span class="tag">scikit-learn</span>
+          <span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">Deep learning</span>
+          <span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">YOLOv8</span><span class="tag">LLM agents</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Engineering and business</h3>
+        <div class="tags">
+          <span class="tag">Git</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">Docker</span>
+          <span class="tag">pytest</span><span class="tag">Account management</span><span class="tag">Sales pipeline and forecasting</span>
+          <span class="tag">Stakeholder communication</span><span class="tag">Data storytelling</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="certifications">
+  <div class="wrap">
+    <h2>Certifications</h2>
+    <p class="lead">Each one links to its official verification page.</p>
+    <div class="certs">
+      <div class="card cert">
+        <div><h3>Data Scientist</h3><p>ZAKA AI · 2025</p></div>
+        <a class="btn" href="https://certificates.zaka.ai/b3feab2b-93e9-4c71-a041-84f155594ce7#acc.3JNXPgYS" target="_blank" rel="noopener">Verify</a>
+      </div>
+      <div class="card cert">
+        <div><h3>Associate Data Scientist</h3><p>DataCamp · 2025</p></div>
+        <a class="btn" href="https://www.datacamp.com/certificate/DSA0016743407326" target="_blank" rel="noopener">Verify</a>
+      </div>
+      <div class="card cert">
+        <div><h3>DataCamp Career Track</h3><p>Statement of accomplishment</p></div>
+        <a class="btn" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/07e6a6608f7e3ab56ee7f2431f28a1255d5729dd" target="_blank" rel="noopener">View</a>
+      </div>
+      <div class="card cert">
+        <div><h3>DataCamp Career Track</h3><p>Statement of accomplishment</p></div>
+        <a class="btn" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/ce0146b8cbc8310516b0e391366dce6f42f761f2" target="_blank" rel="noopener">View</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p class="lead">Interested in data science, analytics or AI work where data meets business? I'd be glad to hear from you.</p>
+    <div class="contact-list">
+      <a class="btn primary" href="mailto:houssam.salehalrifaii@gmail.com">houssam.salehalrifaii@gmail.com</a>
+      <a class="btn" href="tel:+96170775534">+961 70 775 534</a>
+      <a class="btn" href="https://www.linkedin.com/in/houssamsalehalrifaii/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/HoussamAlrifaii" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Houssam Saleh Alrifaii · Beirut, Lebanon</div>
+</footer>
+
+</body>
+</html>
