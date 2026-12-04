@@ -138,6 +138,17 @@
     /* Certifications */
     .certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .cert { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .cert-card { padding: 16px; display: grid; gap: 14px; }
+    .cert-image {
+      position: relative; display: block; aspect-ratio: 1.414 / 1; border-radius: 10px; overflow: hidden;
+      background: linear-gradient(135deg, #22324d, #142034); border: 1px solid var(--border);
+    }
+    .cert-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+    .cert-fallback {
+      position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center;
+      gap: 6px; text-align: center; padding: 16px; color: var(--muted); font-size: 14px;
+    }
+    .cert-fallback strong { color: var(--text); font-size: 18px; }
     .cert h3 { font-size: 16px; margin: 0 0 2px; }
     .cert p { margin: 0; color: var(--muted); font-size: 14px; }
 
@@ -291,25 +302,29 @@
     <h3 style="font-size:22px;margin:48px 0 0;">Other projects</h3>
     <div class="other" style="margin-top:20px;">
       <div class="card">
-        <h4>Smart Justice: recidivism risk</h4>
+        <h4>Smart Justice: recidivism and violent behavior</h4>
         <p>Logistic regression and random forest models to assess reoffending risk, with a bias analysis across demographic groups.</p>
         <div class="tags"><span class="tag">scikit-learn</span><span class="tag">Fairness analysis</span></div>
+        <p style="margin:12px 0 0;"><a href="https://github.com/HoussamAlrifaii/Smart-Justice-Predictive-Analytics-for-Recidivism-and-Violent-Behavior" target="_blank" rel="noopener">View on GitHub →</a></p>
       </div>
       <div class="card">
-        <h4>AI for Insurance</h4>
-        <p>Predicting medical costs and classifying smoking behavior (97% accuracy) from insurance data.
-          <a href="https://github.com/HoussamAlrifaii/AI-for-Insurance-Costs-and-Smoking-Behavior" target="_blank" rel="noopener">GitHub</a></p>
+        <h4>AI for Insurance: costs and smoking behavior</h4>
+        <p>Predicting medical costs and classifying smoking behavior (97% accuracy) from insurance data.</p>
         <div class="tags"><span class="tag">Regression</span><span class="tag">Classification</span></div>
+        <p style="margin:12px 0 0;"><a href="https://github.com/HoussamAlrifaii/AI-for-Insurance-Costs-and-Smoking-Behavior" target="_blank" rel="noopener">View on GitHub →</a></p>
       </div>
       <div class="card">
-        <h4>Object detection and tracking</h4>
-        <p>A Flask web app for real-time detection and tracking with a custom-trained YOLOv8 model, Kalman filter and ByteTrack.</p>
+        <h4>Object detection for traffic analysis</h4>
+        <p>Real-time detection and tracking with a custom-trained YOLOv8 model, Kalman filter and ByteTrack, served in a Flask web app.
+          Team project in the ZAKA AI apprenticeship.</p>
         <div class="tags"><span class="tag">YOLOv8</span><span class="tag">Computer vision</span><span class="tag">Flask</span></div>
+        <p style="margin:12px 0 0;"><a href="https://github.com/zaka-ai/Apprenticeship-C2-Object-Detection-for-Traffic-Analysis" target="_blank" rel="noopener">View on GitHub →</a></p>
       </div>
       <div class="card">
-        <h4>PawsNClaws: image classification</h4>
-        <p>A VGG16 convolutional network classifying cats and dogs (89% accuracy) with K-fold cross-validation.</p>
-        <div class="tags"><span class="tag">Deep learning</span><span class="tag">TensorFlow / Keras</span></div>
+        <h4>Employee attrition analysis</h4>
+        <p>Exploratory analysis of employee data and a dashboard of attrition drivers, used to inform retention strategy.</p>
+        <div class="tags"><span class="tag">EDA</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Dashboard</span></div>
+        <p style="margin:12px 0 0;"><a href="https://github.com/HoussamAlrifaii/Employee-Attrition-Analysis" target="_blank" rel="noopener">View on GitHub →</a></p>
       </div>
     </div>
   </div>
@@ -406,23 +421,51 @@
 <section class="alt" id="certifications">
   <div class="wrap">
     <h2>Certifications</h2>
-    <p class="lead">Each one links to its official verification page.</p>
+    <p class="lead">Click a certificate to open its official verification page.</p>
     <div class="certs">
-      <div class="card cert">
-        <div><h3>Data Scientist</h3><p>ZAKA AI · 2025</p></div>
-        <a class="btn" href="https://certificates.zaka.ai/b3feab2b-93e9-4c71-a041-84f155594ce7#acc.3JNXPgYS" target="_blank" rel="noopener">Verify</a>
+      <div class="card cert-card">
+        <a class="cert-image" href="https://certificates.zaka.ai/b3feab2b-93e9-4c71-a041-84f155594ce7#acc.3JNXPgYS" target="_blank" rel="noopener" aria-label="Data Scientist certificate">
+          <img src="assets/certificates/zaka-data-scientist.jpg" alt="Data Scientist certificate, ZAKA AI" loading="lazy"
+               onerror="this.remove()">
+          <span class="cert-fallback"><strong>Data Scientist</strong><span>ZAKA AI · 2025</span></span>
+        </a>
+        <div class="cert">
+          <div><h3>Data Scientist</h3><p>ZAKA AI · 2025</p></div>
+          <a class="btn" href="https://certificates.zaka.ai/b3feab2b-93e9-4c71-a041-84f155594ce7#acc.3JNXPgYS" target="_blank" rel="noopener">Verify</a>
+        </div>
       </div>
-      <div class="card cert">
-        <div><h3>Associate Data Scientist</h3><p>DataCamp · 2025</p></div>
-        <a class="btn" href="https://www.datacamp.com/certificate/DSA0016743407326" target="_blank" rel="noopener">Verify</a>
+      <div class="card cert-card">
+        <a class="cert-image" href="https://www.datacamp.com/certificate/DSA0016743407326" target="_blank" rel="noopener" aria-label="Associate Data Scientist certificate">
+          <img src="assets/certificates/datacamp-associate-data-scientist.jpg" alt="Associate Data Scientist certificate, DataCamp" loading="lazy"
+               onerror="this.remove()">
+          <span class="cert-fallback"><strong>Associate Data Scientist</strong><span>DataCamp · 2025</span></span>
+        </a>
+        <div class="cert">
+          <div><h3>Associate Data Scientist</h3><p>DataCamp · 2025</p></div>
+          <a class="btn" href="https://www.datacamp.com/certificate/DSA0016743407326" target="_blank" rel="noopener">Verify</a>
+        </div>
       </div>
-      <div class="card cert">
-        <div><h3>DataCamp Career Track</h3><p>Statement of accomplishment</p></div>
-        <a class="btn" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/07e6a6608f7e3ab56ee7f2431f28a1255d5729dd" target="_blank" rel="noopener">View</a>
+      <div class="card cert-card">
+        <a class="cert-image" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/07e6a6608f7e3ab56ee7f2431f28a1255d5729dd" target="_blank" rel="noopener" aria-label="Data Analyst in Python certificate">
+          <img src="assets/certificates/datacamp-data-analyst-python.jpg" alt="Data Analyst in Python certificate, DataCamp career track" loading="lazy"
+               onerror="this.remove()">
+          <span class="cert-fallback"><strong>Data Analyst in Python</strong><span>DataCamp career track · 2024</span></span>
+        </a>
+        <div class="cert">
+          <div><h3>Data Analyst in Python</h3><p>DataCamp career track · 2024</p></div>
+          <a class="btn" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/07e6a6608f7e3ab56ee7f2431f28a1255d5729dd" target="_blank" rel="noopener">Verify</a>
+        </div>
       </div>
-      <div class="card cert">
-        <div><h3>DataCamp Career Track</h3><p>Statement of accomplishment</p></div>
-        <a class="btn" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/ce0146b8cbc8310516b0e391366dce6f42f761f2" target="_blank" rel="noopener">View</a>
+      <div class="card cert-card">
+        <a class="cert-image" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/ce0146b8cbc8310516b0e391366dce6f42f761f2" target="_blank" rel="noopener" aria-label="Associate AI Engineer for Data Scientists certificate">
+          <img src="assets/certificates/datacamp-associate-ai-engineer.jpg" alt="Associate AI Engineer for Data Scientists certificate, DataCamp career track" loading="lazy"
+               onerror="this.remove()">
+          <span class="cert-fallback"><strong>Associate AI Engineer for Data Scientists</strong><span>DataCamp career track · 2024</span></span>
+        </a>
+        <div class="cert">
+          <div><h3>Associate AI Engineer for Data Scientists</h3><p>DataCamp career track · 2024</p></div>
+          <a class="btn" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/ce0146b8cbc8310516b0e391366dce6f42f761f2" target="_blank" rel="noopener">Verify</a>
+        </div>
       </div>
     </div>
   </div>
